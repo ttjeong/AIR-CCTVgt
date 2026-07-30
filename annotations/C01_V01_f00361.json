@@ -1,0 +1,209 @@
+{
+  "licenses": [
+    {
+      "name": "",
+      "id": 0,
+      "url": ""
+    }
+  ],
+  "info": {
+    "contributor": "",
+    "date_created": "",
+    "description": "",
+    "url": "",
+    "version": "",
+    "year": ""
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "person",
+      "supercategory": ""
+    }
+  ],
+  "images": [
+    {
+      "id": 13,
+      "width": 1920,
+      "height": 1080,
+      "file_name": "C01_V01_f00361.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    }
+  ],
+  "annotations": [
+    {
+      "id": 84,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 12870.0,
+      "bbox": [
+        918.0,
+        491.0,
+        66.0,
+        195.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101107",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 85,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 28980.0,
+      "bbox": [
+        687.0,
+        765.0,
+        105.0,
+        276.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101112",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 86,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 7995.0,
+      "bbox": [
+        533.0,
+        503.0,
+        65.0,
+        123.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101104",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 87,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 5698.0,
+      "bbox": [
+        893.0,
+        1002.0,
+        74.0,
+        77.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101110",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 88,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4256.0,
+      "bbox": [
+        1126.0,
+        322.0,
+        32.0,
+        133.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101106",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 89,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 25380.0,
+      "bbox": [
+        856.0,
+        538.0,
+        94.0,
+        270.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101111",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 90,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 27540.0,
+      "bbox": [
+        1001.0,
+        820.0,
+        108.0,
+        255.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101109",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 91,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 20640.0,
+      "bbox": [
+        552.0,
+        574.0,
+        96.0,
+        215.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101103",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 92,
+      "image_id": 13,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 28224.0,
+      "bbox": [
+        1006.0,
+        582.0,
+        112.0,
+        252.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101102",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    }
+  ]
+}

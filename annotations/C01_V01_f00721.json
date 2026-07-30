@@ -1,0 +1,133 @@
+{
+  "licenses": [
+    {
+      "name": "",
+      "id": 0,
+      "url": ""
+    }
+  ],
+  "info": {
+    "contributor": "",
+    "date_created": "",
+    "description": "",
+    "url": "",
+    "version": "",
+    "year": ""
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "person",
+      "supercategory": ""
+    }
+  ],
+  "images": [
+    {
+      "id": 25,
+      "width": 1920,
+      "height": 1080,
+      "file_name": "C01_V01_f00721.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    }
+  ],
+  "annotations": [
+    {
+      "id": 169,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4305.0,
+      "bbox": [
+        1085.0,
+        251.0,
+        41.0,
+        105.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101109",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 170,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2900.0,
+      "bbox": [
+        1134.0,
+        256.0,
+        29.0,
+        100.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101105",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 171,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3880.0,
+      "bbox": [
+        1070.0,
+        194.0,
+        40.0,
+        97.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101102",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 172,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3034.0,
+      "bbox": [
+        827.0,
+        322.0,
+        37.0,
+        82.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101001",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 173,
+      "image_id": 25,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4142.0,
+      "bbox": [
+        1009.0,
+        225.0,
+        38.0,
+        109.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101106",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "licenses": [
+    {
+      "name": "",
+      "id": 0,
+      "url": ""
+    }
+  ],
+  "info": {
+    "contributor": "",
+    "date_created": "",
+    "description": "",
+    "url": "",
+    "version": "",
+    "year": ""
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "person",
+      "supercategory": ""
+    }
+  ],
+  "images": [
+    {
+      "id": 33,
+      "width": 1920,
+      "height": 1080,
+      "file_name": "C01_V01_f00961.jpg",
+      "license": 0,
+      "flickr_url": "",
+      "coco_url": "",
+      "date_captured": 0
+    }
+  ],
+  "annotations": [
+    {
+      "id": 205,
+      "image_id": 33,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 23959.0,
+      "bbox": [
+        634.0,
+        692.0,
+        97.0,
+        247.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101001",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 206,
+      "image_id": 33,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 2688.0,
+      "bbox": [
+        984.0,
+        210.0,
+        28.0,
+        96.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101109",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 207,
+      "image_id": 33,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 4400.0,
+      "bbox": [
+        1009.0,
+        225.0,
+        40.0,
+        110.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101106",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    },
+    {
+      "id": 208,
+      "image_id": 33,
+      "category_id": 1,
+      "segmentation": [],
+      "area": 3496.0,
+      "bbox": [
+        1047.0,
+        184.0,
+        38.0,
+        92.0
+      ],
+      "iscrowd": 0,
+      "attributes": {
+        "Person-ID": "101102",
+        "occluded": false,
+        "rotation": 0.0
+      }
+    }
+  ]
+}
